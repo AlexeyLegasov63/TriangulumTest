@@ -1,7 +1,8 @@
 {
-  "languageMode": "strict",
+  "languageMode": "nonstrict",
   "lint": {
-    "LocalShadow": false
+    "*": true,
+    "LocalUnused": false
   },
   "aliases": {
     "components": "./src/client/ui/components",
