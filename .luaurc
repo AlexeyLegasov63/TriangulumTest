@@ -1,0 +1,12 @@
+{
+  "languageMode": "strict",
+  "lint": {
+    "LocalShadow": false
+  },
+  "aliases": {
+    "components": "./src/client/ui/components",
+    "hooks": "./src/client/ui/hooks",
+    "ui": "./src/client/ui",
+    "packages": "./Packages"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "luau-lsp.studioPlugin.enabled": true,
+  "luau-lsp.completion.imports.stringRequires.enabled": true,
+  "luau-lsp.completion.imports.requireStyle": "alwaysAbsolute",
+  "luau-lsp.ignoreGlobs": ["**/_Index/**"],
+  "luau-lsp.completion.imports.ignoreGlobs": ["**/_Index/**", "Build/**"],
+
+  "stylua.targetReleaseVersion": "latest",
+
+  "files.exclude": {
+    "build/": true,
+    "Packages/": true
+  }
+}
