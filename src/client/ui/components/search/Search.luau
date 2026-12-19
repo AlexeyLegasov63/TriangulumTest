@@ -1,7 +1,8 @@
 local React = require("@packages/React")
 
-local config = require("@ui/config").search
-local font = require("@ui/config").font
+local commonConfig = require("@ui/config")
+local config = commonConfig.search
+local font = commonConfig.font
 local props = require("@ui/props")
 
 local create = React.createElement
@@ -117,8 +118,8 @@ local function Search(properties: Properties)
 			end,
 		}, {
 			create("UIPadding", {
-				PaddingLeft = UDim.new(0, 14),
-				PaddingRight = UDim.new(0, 14),
+				PaddingLeft = UDim.new(0, 8),
+				PaddingRight = UDim.new(0, 8),
 				PaddingTop = UDim.new(0, 8),
 				PaddingBottom = UDim.new(0, 8),
 			}),

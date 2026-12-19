@@ -27,7 +27,7 @@ local function Collapse(properties: Properties)
 	-- 0 = closed .. 1 = open
 	local progress, tween = useTween(if open then 1 else 0, {
 		easing = "quadOut",
-		duration = 0.75,
+		duration = 0.5,
 	})
 	local height, setHeight = useBinding(0) -- Full height
 
@@ -48,7 +48,7 @@ local function Collapse(properties: Properties)
 		ClipsDescendants = true,
 	}, {
 		Content = create("Frame", {
-			Size = UDim2.new(1, 0, 0, 0),
+			Size = UDim2.fromScale(1, 0),
 			AutomaticSize = Enum.AutomaticSize.Y,
 
 			BackgroundTransparency = 1,

@@ -1,8 +1,9 @@
 local ToggleSwitch = require("@components/ToggleSwitch")
 local React = require("@packages/React")
 
-local config = require("@ui/config").search
-local font = require("@ui/config").font
+local commonConfig = require("@ui/config")
+local config = commonConfig.search
+local font = commonConfig.font
 
 local Search = require("@components/search/Search")
 local TreeView = require("@components/search/TreeView")
@@ -17,11 +18,11 @@ local function node(text: string): TreeView.TreeNode
 	return {
 		Id = text,
 		Element = create("TextLabel", {
-			Size = UDim2.new(1, 0, 0, 40),
+			Size = UDim2.new(1, 0, 0, 45),
 			BackgroundTransparency = 1,
 			Text = text .. " (Enabled: " .. tostring(enabled) .. ")",
 			FontFace = font,
-			TextSize = 20,
+			TextSize = 15,
 			TextColor3 = Color3.new(1, 1, 1),
 			TextXAlignment = Enum.TextXAlignment.Left,
 		}, {
