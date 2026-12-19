@@ -1,4 +1,3 @@
-local ToggleSwitch = require("@components/ToggleSwitch")
 local React = require("@packages/React")
 
 local commonConfig = require("@ui/config")
@@ -7,6 +6,7 @@ local font = commonConfig.font
 
 local Search = require("@components/search/Search")
 local TreeView = require("@components/search/TreeView")
+local ToggleSwitch = require("@components/ToggleSwitch")
 
 local create = React.createElement
 local useState = React.useState
@@ -41,7 +41,7 @@ local function node(text: string): TreeView.TreeNode
 	}
 end
 
-local function Example()
+local function App()
 	local nodes = { node("Animations"), node("Makeup"), node("Backgrounds") }
 
 	local open, setOpen = useState(false)
@@ -84,4 +84,4 @@ local function Example()
 	})
 end
 
-return Example
+return App

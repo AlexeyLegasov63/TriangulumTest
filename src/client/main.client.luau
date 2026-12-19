@@ -2,9 +2,9 @@ local React = require("@packages/React")
 local createElement = React.createElement
 local ReactRoblox = require("@packages/ReactRoblox")
 local createRoot = ReactRoblox.createRoot
+local createPortal = ReactRoblox.createPortal
 
-local app1 = require("@ui/apps/sliderTest")
-local app2 = require("@ui/apps/searchTest")
+local apps = { require("@ui/apps/sliderTest"), require("@ui/apps/searchTest") }
 
 -----------------------------------------
 
@@ -12,6 +12,6 @@ local localPlayer = game:GetService("Players").LocalPlayer
 local uiContainer = localPlayer:WaitForChild("PlayerGui") :: PlayerGui
 
 createRoot(Instance.new("Folder")):render(createElement(React.StrictMode, nil, {
-	ReactRoblox.createPortal(createElement(app1), uiContainer),
-	ReactRoblox.createPortal(createElement(app2), uiContainer),
+	createPortal(createElement(apps[1]), uiContainer),
+	createPortal(createElement(apps[2]), uiContainer),
 }))
