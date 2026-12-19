@@ -184,8 +184,7 @@ local function ToggleSwitch(properties: Properties)
 
 			-- Toggle the switch when the track is clicked
 			[React.Event.Activated] = function()
-				valueRef.current = not valueRef.current
-				spring.setGoal(if valueRef.current then 1 else 0)
+				update(not valueRef.current, 0)
 			end,
 		}, {
 			create("UICorner", {

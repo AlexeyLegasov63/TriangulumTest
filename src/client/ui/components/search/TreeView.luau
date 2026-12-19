@@ -35,13 +35,12 @@ type Properties = props.T & {
 local function Tree(properties: Properties)
 	local query = string.lower(properties.Query or "")
 
-	-- The divider is the first item, so it folds away together with the tree
 	local items: { [string]: React.ReactNode } = {}
 
 	local first = true
 	for index, node in properties.Nodes do
 		if query ~= "" and not string.find(string.lower(node.Id), query, 1, true) then
-			continue
+			continue -- Skip nodes that don't match the query
 		end
 
 		-- Add a divider before the first node

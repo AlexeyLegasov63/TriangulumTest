@@ -27,11 +27,12 @@ local function node(text: string): TreeView.TreeNode
 		}, {
 			create("UIPadding", {
 				PaddingLeft = UDim.new(0, 14),
+				PaddingRight = UDim.new(0, 14),
 			}),
 			create(ToggleSwitch, {
 				AnchorPoint = Vector2.new(1, 0.5),
 				Position = UDim2.fromScale(1, 0.5),
-				Size = UDim2.fromScale(0.2, 0.75),
+				Size = UDim2.fromScale(0.1, 0.5),
 				Default = enabled,
 				onChanged = setEnabled,
 			}),
@@ -52,7 +53,7 @@ local function Example()
 		create("CanvasGroup", {
 			AnchorPoint = Vector2.new(0.5, 0),
 			Position = UDim2.fromScale(0.5, 0.3),
-			Size = UDim2.fromOffset(420, 0),
+			Size = UDim2.fromOffset(450, 0),
 			AutomaticSize = Enum.AutomaticSize.Y,
 			BackgroundColor3 = config.backgroundColor,
 			BorderSizePixel = 0,
